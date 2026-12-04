@@ -127,3 +127,20 @@ main { min-width: 0; padding: 39px 45px 45px; }
 .gallery-grid figcaption { font-size: .86rem; color: var(--muted); margin-top: 8px; }
 .kitten-photo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
 @media (max-width: 620px) { .gallery-grid { grid-template-columns: 1fr; } }
+
+/* Final project: history, care guide, video, and form */
+.interest-form { grid-template-columns: 1fr; }
+.content-section, .video-section { margin: 30px 0; padding-top: 25px; border-top: 1px solid var(--border); }
+.content-section h3, .video-section h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.6rem; }
+.history-timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.history-timeline .eyebrow { margin-bottom: 8px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+.supplies-table { width: 100%; min-width: 460px; border-collapse: collapse; font-size: .9rem; text-align: left; }
+.supplies-table caption { padding: 12px; background: var(--secondary); font-weight: bold; }
+.supplies-table th, .supplies-table td { padding: 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.supplies-table thead th { background: var(--primary); color: white; }
+.supplies-table tbody tr:nth-child(even) { background: #f3f7f2; }
+.supplies-table tbody tr:last-child > * { border-bottom: 0; }
+.video-section video { display: block; width: 100%; max-width: 340px; height: auto; border-radius: 12px; background: #293a32; }
+.table-wrap:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 620px) { .history-timeline { grid-template-columns: 1fr; } }
